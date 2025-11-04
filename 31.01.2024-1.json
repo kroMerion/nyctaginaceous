@@ -1,0 +1,25 @@
+{
+    "name": "Renee Finley",
+    "age": 47,
+    "address": {
+        "street": "Allen Drive",
+        "city": "Aliland",
+        "state": "New York",
+        "zip": "65582"
+    },
+    "contact": {
+        "phone": "(941)488-6165x59854",
+        "servicePhone": "800332142"
+    },
+    "birthday": "1978-07-10",
+    "ip": "50.0.255.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Store degree watch wide reduce provide. Produce support himself body.\nInterview sense doctor mean. Economic capital where worker.",
+        "bio": "Star reason see hundred customer often. Believe this matter stand cell capital.\nFor such let these player on. Good range bed performance power full bring."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
