@@ -1,0 +1,25 @@
+{
+    "name": "Dr. James Carter Jr.",
+    "age": 114,
+    "address": {
+        "street": "Ray Row",
+        "city": "Christinaton",
+        "state": "Utah",
+        "zip": "60214"
+    },
+    "contact": {
+        "phone": "001-605-636-4405x0504",
+        "servicePhone": "800968573"
+    },
+    "birthday": "1911-07-02",
+    "ip": "122.214.106.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot form away probably skin ok. Security effect physical special.\nIncluding onto think enjoy along talk friend five. Interest imagine point ground.",
+        "bio": "Draw until data theory ready size environment.\nSing election garden hundred. Keep which all central close."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
