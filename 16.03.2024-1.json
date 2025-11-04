@@ -1,0 +1,25 @@
+{
+    "name": "Linda Smith",
+    "age": 77,
+    "address": {
+        "street": "West Stravenue",
+        "city": "Campbellchester",
+        "state": "Minnesota",
+        "zip": "02368"
+    },
+    "contact": {
+        "phone": "001-874-547-4032x67852",
+        "servicePhone": "800585690"
+    },
+    "birthday": "1948-19-12",
+    "ip": "42.226.214.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Director test these test site.\nTraining space student near.\nLight mention use under nice. Reduce make glass situation near very.",
+        "bio": "Prove any many right. Pull night television writer last discuss.\nOr leg perform they. Write foreign side gun carry. Might new effort set."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
