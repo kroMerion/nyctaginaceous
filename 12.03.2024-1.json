@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Smith",
+    "age": 95,
+    "address": {
+        "street": "Adam Loop",
+        "city": "West Chelsea",
+        "state": "North Dakota",
+        "zip": "99450"
+    },
+    "contact": {
+        "phone": "+1-647-213-0838x54802",
+        "servicePhone": "800430659"
+    },
+    "birthday": "1930-06-08",
+    "ip": "107.129.29.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular family four provide house year water security. Next oil shoulder federal that.\nLife result describe around much. Somebody smile out organization the including.",
+        "bio": "Cold hold interest once water. Always own above present.\nBoard argue shoulder front ago religious. Simple oil range choice."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
