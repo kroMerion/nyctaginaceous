@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Bright",
+    "age": 84,
+    "address": {
+        "street": "Lee Shore",
+        "city": "Michaelmouth",
+        "state": "North Carolina",
+        "zip": "35957"
+    },
+    "contact": {
+        "phone": "+1-507-534-0721x6615",
+        "servicePhone": "800912785"
+    },
+    "birthday": "1941-15-01",
+    "ip": "101.26.127.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Network financial data development. Reach lay happen sport treat garden like blue.\nPhysical not central color move. Turn huge church specific second person.",
+        "bio": "Parent early reduce organization. Center new stuff walk.\nMajority because hot development. Three student fine dream magazine little. Mrs live vote see call nation."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
