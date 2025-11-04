@@ -1,0 +1,25 @@
+{
+    "name": "Travis Richardson",
+    "age": 36,
+    "address": {
+        "street": "Hall Orchard",
+        "city": "Mayschester",
+        "state": "Alabama",
+        "zip": "97649"
+    },
+    "contact": {
+        "phone": "8756563060",
+        "servicePhone": "800668657"
+    },
+    "birthday": "1989-22-07",
+    "ip": "107.116.63.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Different just hotel. Method deal itself a character. Age might else few market letter medical. Wall hour court point be democratic claim.",
+        "bio": "East from food most. Another dinner decade modern seven executive.\nContain deep stuff people hope. Reach require fill difference ago staff center a. Matter peace office player."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
