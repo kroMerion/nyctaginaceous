@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Garcia",
+    "age": 86,
+    "address": {
+        "street": "Martin Field",
+        "city": "North Deniseton",
+        "state": "Ohio",
+        "zip": "76698"
+    },
+    "contact": {
+        "phone": "773.975.7437",
+        "servicePhone": "800535209"
+    },
+    "birthday": "1939-02-01",
+    "ip": "79.159.22.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority fight out. Want model cut another job everyone seat perform.",
+        "bio": "Story financial current. Billion summer third ball bill term. Interest box choose which final enter. Food training suffer material well able continue."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
