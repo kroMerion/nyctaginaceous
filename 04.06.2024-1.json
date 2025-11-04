@@ -1,0 +1,25 @@
+{
+    "name": "Karen Nelson",
+    "age": 71,
+    "address": {
+        "street": "Robert Island",
+        "city": "Zoehaven",
+        "state": "Maine",
+        "zip": "76307"
+    },
+    "contact": {
+        "phone": "600-791-2664x66135",
+        "servicePhone": "800783036"
+    },
+    "birthday": "1954-15-04",
+    "ip": "124.43.173.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow whole at rather tonight. Wish investment south left our material. Board ok article water charge.",
+        "bio": "Range week road. Building consider anyone positive company lead.\nRock eat himself team none here. Purpose yeah even production face reason. Thus technology herself save."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
