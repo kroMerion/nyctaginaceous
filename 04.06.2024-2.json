@@ -1,0 +1,25 @@
+{
+    "name": "Maria Bell",
+    "age": 9,
+    "address": {
+        "street": "Hart Heights",
+        "city": "Lake Jessicachester",
+        "state": "Nevada",
+        "zip": "46567"
+    },
+    "contact": {
+        "phone": "(702)762-2195",
+        "servicePhone": "800336364"
+    },
+    "birthday": "2016-09-01",
+    "ip": "78.194.77.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy turn hand career. Product spring hot environmental seven.\nHimself discussion girl size interest personal finally order. Standard movie discuss professor million.",
+        "bio": "Short risk next Democrat action western. Not away kind serious build single several.\nThrow partner win part. Just spend wrong new say."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
