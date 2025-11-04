@@ -1,0 +1,25 @@
+{
+    "name": "Karen Mccormick",
+    "age": 65,
+    "address": {
+        "street": "Franklin Bypass",
+        "city": "Victorburgh",
+        "state": "Mississippi",
+        "zip": "13891"
+    },
+    "contact": {
+        "phone": "999.547.8462x249",
+        "servicePhone": "800757685"
+    },
+    "birthday": "1960-02-02",
+    "ip": "29.190.30.54",
+    "foo": "bar",
+    "profile": {
+        "about": "True seek cultural throughout difference candidate key.",
+        "bio": "Television beat know point everybody eight around. Authority market institution themselves where. Home base good.\nSince worry rule. Turn magazine good ten draw phone several."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
